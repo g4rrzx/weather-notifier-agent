@@ -1,0 +1,45 @@
+{
+    "name": "Auto Weather Notifier",
+    "version": "1.0.0",
+    "locations": [
+        {
+            "name": "Jakarta Pusat",
+            "query": "Jakarta",
+            "priority": "high"
+        },
+        {
+            "name": "Depok - Sawangan",
+            "query": "Sawangan",
+            "priority": "high"
+        },
+        {
+            "name": "Tangsel - Pamulang",
+            "query": "Pamulang",
+            "priority": "medium"
+        }
+    ],
+    "schedule": {
+        "morning_check": "06:00",
+        "evening_check": "16:00",
+        "timezone": "Asia/Jakarta"
+    },
+    "notifications": {
+        "enabled": true,
+        "channel": "telegram",
+        "targets": ["@g4rrzx"]
+    },
+    "thresholds": {
+        "rain_alert_pct": 70,
+        "uv_alert_index": 8,
+        "heat_alert_celsius": 32,
+        "cold_alert_celsius": 24,
+        "humidity_alert_pct": 85,
+        "wind_alert_kmph": 20
+    },
+    "features": {
+        "self_improvement": true,
+        "history_tracking": true,
+        "multi_location": true,
+        "smart_recommendations": true
+    }
+}
